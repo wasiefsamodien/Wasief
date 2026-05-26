@@ -3,9 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Coffee Date ☕💖</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Caveat:wght@700&display=swap" rel="stylesheet">
+<title>Coffee With Me ☕💖</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 
 <style>
 
@@ -19,30 +21,33 @@ body{
     font-family:'Poppins',sans-serif;
     height:100vh;
     overflow:hidden;
-    background:
-    linear-gradient(
-        rgba(255,192,203,0.18),
-        rgba(255,228,196,0.18)
-    ),
-    url('https://images.unsplash.com/photo-1511920170033-f8396924c348?q=80&w=1200&auto=format&fit=crop');
-    background-size:cover;
-    background-position:center;
     display:flex;
     justify-content:center;
     align-items:center;
+
+    background:
+    linear-gradient(
+        rgba(255,182,193,0.20),
+        rgba(255,228,196,0.18)
+    ),
+    url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1400&auto=format&fit=crop');
+
+    background-size:cover;
+    background-position:center;
     position:relative;
 }
 
-/* Dark soft overlay */
+/* dreamy overlay */
+
 body::before{
     content:"";
     position:absolute;
     inset:0;
-    background:rgba(0,0,0,0.28);
+    background:rgba(0,0,0,0.30);
     backdrop-filter:blur(2px);
 }
 
-/* Floating hearts */
+/* floating hearts */
 
 .hearts{
     position:absolute;
@@ -54,12 +59,13 @@ body::before{
 
 .heart{
     position:absolute;
-    color:rgba(255,255,255,0.7);
-    font-size:20px;
+    font-size:22px;
+    color:rgba(255,255,255,0.75);
     animation:float 7s linear infinite;
 }
 
 @keyframes float{
+
     from{
         transform:translateY(100vh);
         opacity:1;
@@ -69,27 +75,39 @@ body::before{
         transform:translateY(-10vh);
         opacity:0;
     }
+
 }
 
-/* Main card */
+/* glass card */
 
 .card{
     position:relative;
     z-index:2;
+
     width:90%;
     max-width:420px;
+
+    padding:38px 30px;
+
+    border-radius:32px;
+
     background:rgba(255,255,255,0.14);
-    backdrop-filter:blur(14px);
-    border:1px solid rgba(255,255,255,0.25);
-    border-radius:30px;
-    padding:38px 28px;
+
+    backdrop-filter:blur(16px);
+
+    border:1px solid rgba(255,255,255,0.22);
+
     text-align:center;
+
     color:white;
-    box-shadow:0 10px 40px rgba(0,0,0,0.25);
-    animation:fadeIn 1.2s ease;
+
+    box-shadow:0 10px 40px rgba(0,0,0,0.28);
+
+    animation:fadeIn 1s ease;
 }
 
 @keyframes fadeIn{
+
     from{
         opacity:0;
         transform:translateY(20px);
@@ -99,34 +117,43 @@ body::before{
         opacity:1;
         transform:translateY(0);
     }
+
 }
 
 .coffee{
-    font-size:58px;
-    margin-bottom:15px;
+    font-size:60px;
+    margin-bottom:14px;
 }
 
 h1{
     font-family:'Caveat',cursive;
-    font-size:48px;
-    margin-bottom:15px;
+    font-size:50px;
+    margin-bottom:14px;
 }
 
 p{
     font-size:15px;
     line-height:1.8;
-    color:#f4f4f4;
+    color:#f6f6f6;
     margin-bottom:18px;
 }
 
+/* buttons */
+
 button{
     border:none;
-    padding:14px 28px;
     border-radius:40px;
-    cursor:pointer;
-    font-size:15px;
-    transition:0.3s;
+
+    padding:14px 30px;
+
     margin:8px;
+
+    cursor:pointer;
+
+    font-size:15px;
+
+    transition:0.3s;
+
     font-weight:500;
 }
 
@@ -134,44 +161,56 @@ button:hover{
     transform:scale(1.06);
 }
 
-.primary{
+.primary-btn{
     background:#ff6b9d;
     color:white;
+
     box-shadow:0 5px 18px rgba(255,107,157,0.4);
 }
 
-.secondary{
-    background:rgba(255,255,255,0.2);
+.secondary-btn{
+    background:rgba(255,255,255,0.18);
     color:white;
-    border:1px solid rgba(255,255,255,0.2);
+
+    border:1px solid rgba(255,255,255,0.18);
 }
 
 .hidden{
     display:none;
 }
 
+/* date picker */
+
 input[type="date"]{
-    margin-top:18px;
-    padding:14px;
+
     width:100%;
+
+    padding:14px;
+
+    margin-top:18px;
+
     border:none;
+
     border-radius:18px;
+
     font-size:16px;
+
     background:rgba(255,255,255,0.92);
+
     color:#444;
 }
 
 .message{
     margin-top:22px;
-    color:#fff3f7;
     font-size:15px;
+    color:#fff4f7;
     font-weight:500;
 }
 
 .small-text{
-    margin-top:8px;
+    margin-top:10px;
     font-size:13px;
-    opacity:0.9;
+    opacity:0.92;
 }
 
 .fade{
@@ -183,47 +222,49 @@ input[type="date"]{
 
 <body>
 
-<!-- Floating Hearts -->
+<!-- floating hearts -->
 
 <div class="hearts">
+
     <div class="heart" style="left:10%; animation-delay:0s;">💖</div>
-    <div class="heart" style="left:20%; animation-delay:3s;">💕</div>
-    <div class="heart" style="left:35%; animation-delay:1s;">💗</div>
-    <div class="heart" style="left:50%; animation-delay:5s;">💞</div>
-    <div class="heart" style="left:70%; animation-delay:2s;">💘</div>
+    <div class="heart" style="left:22%; animation-delay:3s;">💕</div>
+    <div class="heart" style="left:40%; animation-delay:1s;">💗</div>
+    <div class="heart" style="left:55%; animation-delay:5s;">💞</div>
+    <div class="heart" style="left:75%; animation-delay:2s;">💘</div>
     <div class="heart" style="left:90%; animation-delay:4s;">🤍</div>
+
 </div>
 
-<!-- MAIN CARD -->
+<!-- main card -->
 
 <div class="card">
 
-    <!-- INTRO PAGE -->
+    <!-- PAGE 1 -->
 
     <div id="introPage" class="fade">
 
         <div class="coffee">☕💖</div>
 
-        <h1>Hey You</h1>
+        <h1>Hey Beautiful</h1>
 
         <p>
-            I just wanted to remind you that you’re genuinely wonderful.
+            I just wanted to remind you that you are genuinely wonderful.
             You deserve soft moments, warm coffee,
             genuine smiles, and to be treated in a way
-            that makes your heart feel lighter.
+            that makes you feel special.
         </p>
 
         <p>
             So there’s something I wanted to ask you...
         </p>
 
-        <button class="primary" onclick="nextPage()">
+        <button class="primary-btn" onclick="nextPage()">
             Continue ✨
         </button>
 
     </div>
 
-    <!-- QUESTION PAGE -->
+    <!-- PAGE 2 -->
 
     <div id="questionPage" class="hidden fade">
 
@@ -232,16 +273,16 @@ input[type="date"]{
         <h1>Coffee With Me?</h1>
 
         <p>
-            I’d really love to take you out for coffee,
-            spend time with you,
+            I’d really love to spend time with you,
+            take you out for coffee,
             and hopefully make your day a little better 💕
         </p>
 
-        <button class="primary" onclick="showCalendar()">
+        <button class="primary-btn" onclick="showCalendar()">
             Yes 🥺
         </button>
 
-        <button class="secondary" onclick="showNoMessage()">
+        <button class="secondary-btn" onclick="showNoMessage()">
             No 😢
         </button>
 
@@ -251,7 +292,7 @@ input[type="date"]{
 
     </div>
 
-    <!-- CALENDAR PAGE -->
+    <!-- PAGE 3 -->
 
     <div id="calendarPage" class="hidden fade">
 
@@ -273,6 +314,8 @@ input[type="date"]{
 
 <script>
 
+/* intro -> question */
+
 function nextPage(){
 
     document.getElementById("introPage")
@@ -282,6 +325,8 @@ function nextPage(){
     .classList.remove("hidden");
 
 }
+
+/* question -> calendar */
 
 function showCalendar(){
 
@@ -293,17 +338,23 @@ function showCalendar(){
 
 }
 
+/* no button popup */
+
 function showNoMessage(){
 
     const answer = confirm(
-        "Are you sure? 🥺\n\nI think we’d have a really cute coffee date ☕💖"
+        "Are you sure? 🥺\n\nI think we'd have a really cute coffee date ☕💖"
     );
 
     if(!answer){
+
         showCalendar();
+
     }
 
 }
+
+/* after choosing date */
 
 document.getElementById("datePicker")
 .addEventListener("change", function(){
